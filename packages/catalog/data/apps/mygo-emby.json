@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "mygo-emby",
+	"name": "MyGo Emby",
+	"author": "may3rr",
+	"kind": "native",
+	"platforms": [
+		"mac"
+	],
+	"group": "media",
+	"url": "https://github.com/may3rr/MyGo-Emby",
+	"repo": "may3rr/MyGo-Emby",
+	"summary": {
+		"en": "A native macOS client for Emby and Jellyfin servers: browse your library, search and play video.",
+		"zh-CN": "Emby 与 Jellyfin 的 macOS 原生客户端：浏览、搜索与播放视频。",
+		"zh-TW": "Emby 與 Jellyfin 的 macOS 原生用戶端：瀏覽、搜尋與播放影片。",
+		"ja": "Emby・Jellyfin 用 macOS ネイティブクライアント。閲覧・検索・動画再生に対応。",
+		"ko": "Emby·Jellyfin용 macOS 네이티브 클라이언트. 라이브러리 탐색, 검색, 동영상 재생."
+	},
+	"description": {
+		"en": "A desktop client for Emby and Jellyfin servers, drawn with MyGo's native UI with no web view and playing video through macOS's AVPlayerLayer. It browses and searches libraries, switches between accounts, skips intros and credits, and reads SRT, WebVTT and ASS subtitles; files it cannot play open in IINA, mpv or VLC. A 0.1.0 beta, tested on macOS and run from source.",
+		"zh-CN": "Emby 与 Jellyfin 桌面客户端，由 MyGo 原生 UI 绘制，没有 WebView，视频通过 macOS 的 AVPlayerLayer 播放。可以浏览和搜索媒体库、切换多个账户、跳过片头片尾，支持 SRT、WebVTT 与 ASS 字幕；播放不了的文件可交给 IINA、mpv 或 VLC。目前是 0.1.0 测试版，主要在 macOS 上验证，需从源码运行。",
+		"zh-TW": "Emby 與 Jellyfin 桌面用戶端，由 MyGo 原生 UI 繪製，沒有 WebView，影片透過 macOS 的 AVPlayerLayer 播放。可以瀏覽與搜尋媒體庫、切換多個帳號、跳過片頭片尾，支援 SRT、WebVTT 與 ASS 字幕；無法播放的檔案可交給 IINA、mpv 或 VLC。目前為 0.1.0 測試版，主要在 macOS 上驗證，需從原始碼執行。",
+		"ja": "MyGo のネイティブ UI で描かれた Emby・Jellyfin 用デスクトップクライアント。WebView はなく、動画は macOS の AVPlayerLayer で再生します。ライブラリの閲覧と検索、複数アカウントの切り替え、オープニングとエンディングのスキップに対応し、SRT・WebVTT・ASS 字幕を読み込めます。再生できないファイルは IINA、mpv、VLC に渡せます。現在は 0.1.0 のベータ版で、主に macOS で検証されており、ソースから実行します。",
+		"ko": "MyGo의 네이티브 UI로 그린 Emby·Jellyfin 데스크톱 클라이언트로, WebView 없이 macOS의 AVPlayerLayer로 동영상을 재생합니다. 라이브러리를 둘러보고 검색하며, 여러 계정을 전환하고, 오프닝과 엔딩을 건너뛰고, SRT, WebVTT, ASS 자막을 읽습니다. 재생할 수 없는 파일은 IINA, mpv, VLC로 열 수 있습니다. 현재 0.1.0 베타로 주로 macOS에서 검증되었고 소스에서 실행합니다."
+	},
+	"icon": {
+		"file": "mygo-emby.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "mygo-emby.webp",
+	"added": "2026-12-09T02:32:01Z"
+}
