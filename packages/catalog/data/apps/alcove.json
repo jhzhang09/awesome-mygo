@@ -1,0 +1,33 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "alcove",
+	"name": "Alcove",
+	"author": "yiyiSmallti",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://github.com/yiyiSmallti/precinct-alcove",
+	"repo": "yiyiSmallti/precinct-alcove",
+	"summary": {
+		"en": "A desktop workspace that launches and supervises local coding agents, one git worktree per task.",
+		"zh-CN": "在桌面上拉起并监管本机的编程 agent，每个任务一个 git worktree。",
+		"zh-TW": "在桌面上啟動並監管本機的程式設計 agent，每項任務一個 git worktree。",
+		"ja": "ローカルのコーディングエージェントを起動・監督するデスクトップの作業場。",
+		"ko": "로컬 코딩 에이전트를 띄우고 감독하는 데스크톱 작업 공간. 작업마다 git worktree를 둡니다."
+	},
+	"description": {
+		"en": "A macOS and Windows workspace for local coding agents, drawn with MyGo's native UI. It launches and supervises dsh, Index, Pi, Codex and Claude Code, with a task panel, an approval inbox, a git worktree per task and a diff view. Plugins add a daily bot, reminders and organization features; without them it needs no server and calls the configured model endpoint directly.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的 macOS 与 Windows 桌面工位，用来拉起和监管本机的编程 agent：dsh、Index、Pi、Codex 与 Claude Code。它有任务面板和审批收件箱，每个任务一个 git worktree，并可查看 diff。日常 bot、提醒和组织功能由插件提供；不装插件时不依赖任何服务端，模型调用直连配置的端点。",
+		"zh-TW": "以 MyGo 原生 UI 繪製的 macOS 與 Windows 桌面工作站，用來啟動並監管本機的程式設計 agent：dsh、Index、Pi、Codex 與 Claude Code。它有任務面板和審批收件匣，每項任務一個 git worktree，並可檢視 diff。日常 bot、提醒與組織功能由外掛提供；不裝外掛時不依賴任何伺服器，模型呼叫直連設定的端點。",
+		"ja": "MyGo のネイティブ UI で描かれた macOS・Windows 向けのデスクトップ作業場で、dsh、Index、Pi、Codex、Claude Code といったローカルのコーディングエージェントを起動・監督します。タスクパネル、承認の受信箱、タスクごとの git worktree と diff 表示を備えています。日常 bot、リマインダー、組織向け機能はプラグインで追加し、入れなければサーバーに頼らず、設定したモデルのエンドポイントに直接つなぎます。",
+		"ko": "MyGo의 네이티브 UI로 그린 macOS·Windows용 데스크톱 작업 공간으로, dsh, Index, Pi, Codex, Claude Code 같은 로컬 코딩 에이전트를 띄우고 감독합니다. 작업 패널과 승인 수신함, 작업마다 하나씩 두는 git worktree와 diff 보기를 갖췄습니다. 일상 bot, 알림, 조직 기능은 플러그인으로 더하며, 플러그인이 없으면 서버 없이 설정한 모델 엔드포인트에 바로 연결합니다."
+	},
+	"icon": {
+		"file": "alcove.webp"
+	},
+	"screenshot": "alcove.webp",
+	"added": "2026-12-09T02:32:01Z"
+}
