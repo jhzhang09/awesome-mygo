@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "mihub",
+	"name": "MiHub",
+	"author": "wkwbk",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "network",
+	"url": "https://github.com/wkwbk/MiHub",
+	"repo": "wkwbk/MiHub",
+	"summary": {
+		"en": "Desktop client for MiHub, a self-hosted panel for proxy subscriptions, nodes and VPS workers.",
+		"zh-CN": "MiHub 自托管代理订阅面板的桌面客户端，管理订阅、节点与 VPS Worker。",
+		"zh-TW": "MiHub 自架代理訂閱面板的桌面用戶端，管理訂閱、節點與 VPS Worker。",
+		"ja": "プロキシ購読、ノード、VPS Worker を管理する自己ホスト型パネル MiHub のデスクトップ版。",
+		"ko": "프록시 구독, 노드, VPS Worker를 관리하는 셀프 호스팅 패널 MiHub의 데스크톱 앱."
+	},
+	"description": {
+		"en": "The desktop client of MiHub, a self-hosted panel that merges upstream proxy subscriptions and manual nodes into profiles, filters and renames nodes, manages mihub-worker agents on VPSes and outputs configs for Clash, Sing-Box, Surge and other clients. MyGo runs the panel and its Vue 3 frontend in the system WebView with a tray icon; the mihub-master server and workers are built separately.",
+		"zh-CN": "MiHub 是自托管的订阅管理面板，这是它的桌面客户端：把上游订阅与手动节点组合成订阅组，过滤、重命名节点，集中管理各台 VPS 上的 mihub-worker，并为 Clash、Sing-Box、Surge 等客户端输出配置。MyGo 以系统 WebView 加托盘运行面板及其 Vue 3 前端；mihub-master 服务端与 Worker 另行构建。",
+		"zh-TW": "MiHub 是自架的訂閱管理面板，這是它的桌面用戶端：把上游訂閱與手動節點組合成訂閱組，過濾、重新命名節點，集中管理各台 VPS 上的 mihub-worker，並為 Clash、Sing-Box、Surge 等用戶端輸出設定。MyGo 以系統 WebView 加系統匣執行面板及其 Vue 3 前端；mihub-master 伺服器與 Worker 另行建置。",
+		"ja": "セルフホスト型の購読管理パネル MiHub のデスクトップクライアント。上流の購読と手動ノードをプロファイルにまとめ、ノードを絞り込み・リネームし、各 VPS の mihub-worker を一元管理して、Clash、Sing-Box、Surge などのクライアント向けに設定を出力します。MyGo がパネルと Vue 3 フロントエンドをシステムの WebView とトレイで動かし、mihub-master サーバーと Worker は別にビルドされます。",
+		"ko": "셀프 호스팅 구독 관리 패널 MiHub의 데스크톱 클라이언트입니다. 업스트림 구독과 수동 노드를 프로필로 묶고, 노드를 걸러 이름을 바꾸며, 여러 VPS의 mihub-worker를 관리하고, Clash, Sing-Box, Surge 등 클라이언트용 설정을 내보냅니다. MyGo가 패널과 Vue 3 프런트엔드를 시스템 WebView와 트레이로 실행하며, mihub-master 서버와 Worker는 따로 빌드됩니다."
+	},
+	"icon": {
+		"file": "mihub.webp"
+	},
+	"screenshot": "mihub.webp",
+	"added": "2026-12-09T02:32:01Z"
+}
