@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "paddock",
+	"name": "Paddock",
+	"author": "ChengAoShen",
+	"kind": "native",
+	"platforms": [
+		"mac",
+		"win",
+		"linux"
+	],
+	"category": "DeveloperApplication",
+	"group": "agents",
+	"url": "https://paddock.ing",
+	"repo": "ChengAoShen/Paddock",
+	"summary": {
+		"en": "One panel for teams of AI coding agents, with a pooled subscription gateway and phone control.",
+		"zh-CN": "一个面板管理跨厂商的 AI 编程 Agent 团队，订阅合成额度池，手机随时接管。",
+		"zh-TW": "一個面板管理跨廠商的 AI 程式 Agent 團隊，訂閱合成額度池，手機隨時接管。",
+		"ja": "各社の AI コーディングエージェントを 1 つのパネルでチーム管理。サブスクを共有プールにし、スマホでも操作。",
+		"ko": "여러 회사의 AI 코딩 에이전트를 한 패널에서 팀으로 관리하고, 구독을 하나의 풀로 묶어 휴대폰으로도 제어합니다."
+	},
+	"description": {
+		"en": "Run Claude Code, Codex, OpenCode, Kimi Code and more as one team: a graph, a timeline and a board of every agent, approvals in one queue, one-click workflows (lead and workers, best of N, review loops, pipelines, schedules) and conversations that split and merge back. Subscriptions and API keys go into one pool that switches accounts when one runs out. Computers join over SSH or a pairing code, and iOS and Android approve and follow along. Native MyGo UI; the site's live demo is its WebAssembly build.",
+		"zh-CN": "把 Claude Code、Codex、OpenCode、Kimi Code 等 Agent 当成一个团队来用：关系图、时间线、看板列看全局，审批集中处理，一键启动主控派活、多版本择优、评审循环、流水线、定时等工作流，对话还能拆分并行、做完合回。订阅和 API Key 合成一个额度池，用完自动换账号。多台电脑通过 SSH 或配对码加入，iOS 和 Android 随时审批、看进度。界面由 MyGo 原生绘制，官网的在线演示就是它的 WebAssembly 版本。"
+	},
+	"screenshot": "paddock.webp",
+	"icon": {
+		"file": "paddock.webp"
+	},
+	"added": "2026-12-08T00:39:37Z"
+}
