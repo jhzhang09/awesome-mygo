@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "lorca-huhanpan",
+	"name": "Lorca",
+	"author": "huhanpan",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "ai",
+	"url": "https://github.com/huhanpan/lorca",
+	"repo": "huhanpan/lorca",
+	"summary": {
+		"en": "Create AI bots that run on your own computers and chat with them one to one or in groups.",
+		"zh-CN": "创建运行在你自己电脑上的 AI 机器人，一对一或在群聊中与它们对话。",
+		"zh-TW": "建立在你自己電腦上執行的 AI 機器人，一對一或在群組中與它們對話。",
+		"ja": "自分のコンピューターで動く AI ボットを作り、1対1やグループで会話できるアプリ。",
+		"ko": "내 컴퓨터에서 돌아가는 AI 봇을 만들고 1:1이나 그룹으로 대화하는 앱."
+	},
+	"description": {
+		"en": "The desktop client of Lorca for macOS, Windows and Linux, drawn with MyGo's native UI. It is a front end for Lorca's Rust CLI, which it bundles and launches, and the phone apps are built separately with Expo. You create AI bots and talk to them 1:1 or in a group chat where they hand work to each other, and they run on paired computers you own, with end-to-end encrypted traffic.",
+		"zh-CN": "Lorca 的 macOS、Windows 与 Linux 桌面客户端，由 MyGo 原生 UI 绘制。它是 Lorca 的 Rust 命令行工具的界面，会随附并启动该工具；手机应用则另用 Expo 开发。你可以创建 AI 机器人，一对一聊天，或拉进群聊让它们互相分派工作；机器人运行在你配对的自有电脑上，流量端到端加密。",
+		"zh-TW": "Lorca 的 macOS、Windows 與 Linux 桌面用戶端，由 MyGo 原生 UI 繪製。它是 Lorca 的 Rust 命令列工具的介面，會隨附並啟動該工具；手機 App 則另以 Expo 開發。你可以建立 AI 機器人，一對一聊天，或拉進群組讓它們互相分派工作；機器人在你配對的自有電腦上執行，流量端對端加密。",
+		"ja": "Lorca の macOS・Windows・Linux 向けデスクトップクライアントで、MyGo のネイティブ UI で描かれています。Lorca の Rust 製 CLI の画面として、同梱した CLI を起動して動きます。スマートフォン版は別に Expo で作られています。AI ボットを作って1対1で話したり、グループチャットに入れて互いに仕事を渡させたりでき、ボットはペアリングした自分のコンピューターで動き、通信はエンドツーエンドで暗号化されます。",
+		"ko": "macOS, Windows, Linux용 Lorca 데스크톱 클라이언트로, MyGo의 네이티브 UI로 그렸습니다. Lorca의 Rust CLI를 위한 화면으로 번들된 CLI를 실행하며, 휴대폰 앱은 따로 Expo로 만들어졌습니다. AI 봇을 만들어 1:1로 대화하거나 그룹 채팅에 넣어 서로 일을 넘기게 할 수 있고, 봇은 페어링한 내 컴퓨터에서 실행되며 통신은 종단간 암호화됩니다."
+	},
+	"icon": {
+		"file": "lorca-huhanpan.webp"
+	},
+	"screenshot": "lorca-huhanpan.webp",
+	"added": "2026-12-09T02:32:01Z"
+}
