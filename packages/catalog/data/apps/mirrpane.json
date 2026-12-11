@@ -27,9 +27,6 @@
 	"icon": {
 		"file": "mirrpane.webp"
 	},
-	"provisional": [
-		"icon"
-	],
 	"screenshot": "mirrpane.webp",
 	"added": "2026-12-06T02:31:23Z"
 }
