@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "esp32-airdrop",
+	"name": "esp32-airdrop",
+	"author": "Curtion",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "devices",
+	"url": "https://curtion.github.io/esp32-airdrop/",
+	"repo": "Curtion/esp32-airdrop",
+	"summary": {
+		"en": "Sends files between iPhones and a Windows PC over AirDrop, through an ESP32-C5 board.",
+		"zh-CN": "借助 ESP32-C5，在 iPhone 与 Windows 之间用隔空投送互传文件。",
+		"zh-TW": "藉助 ESP32-C5，在 iPhone 與 Windows 之間用隔空投送互傳檔案。",
+		"ja": "ESP32-C5 経由で iPhone と Windows の間を AirDrop でファイル送受信。",
+		"ko": "ESP32-C5를 거쳐 iPhone과 Windows PC 간 AirDrop 파일 전송."
+	},
+	"description": {
+		"en": "The Windows side of an AirDrop bridge: an ESP32-C5 board speaks AirDrop, so an iPhone can send files to the PC with its built-in AirDrop and no extra app, and the PC can send files back while the iPhone is set to Everyone for 10 Minutes, at about 800 KiB/s. This host app is drawn with MyGo's native UI; the ESP32-C5 firmware is built with ESP-IDF and flashed from a separate web page.",
+		"zh-CN": "AirDrop 桥接方案中的 Windows 端：由 ESP32-C5 开发板实现 AirDrop 协议，iPhone 无需安装软件，用系统自带的隔空投送就能把文件发到电脑；iPhone 打开“所有人（10 分钟）”后，电脑也能把文件传回手机，实测约 800KiB/s。这个上位机由 MyGo 原生 UI 绘制，ESP32-C5 固件则用 ESP-IDF 开发，通过单独的网页刷写。",
+		"zh-TW": "AirDrop 橋接方案中的 Windows 端：由 ESP32-C5 開發板實作 AirDrop 協定，iPhone 不必安裝軟體，用系統內建的隔空投送就能把檔案傳到電腦；iPhone 開啟「所有人（10 分鐘）」後，電腦也能把檔案傳回手機，實測約 800KiB/s。這個主機端程式由 MyGo 原生 UI 繪製，ESP32-C5 韌體則以 ESP-IDF 開發，透過另一個網頁燒錄。",
+		"ja": "AirDrop ブリッジの Windows 側アプリです。ESP32-C5 ボードが AirDrop プロトコルを担うので、iPhone はアプリを入れずに標準の AirDrop でファイルを PC に送れます。iPhone を「すべての人（10分間）」にすれば PC からも送り返せ、実測で約 800KiB/s です。このホストアプリは MyGo のネイティブ UI で描かれ、ESP32-C5 のファームウェアは ESP-IDF で作られ、別の Web ページから書き込みます。",
+		"ko": "AirDrop 브리지의 Windows 쪽 앱입니다. ESP32-C5 보드가 AirDrop 프로토콜을 맡아 iPhone은 앱 설치 없이 기본 AirDrop으로 PC에 파일을 보낼 수 있고, iPhone을 '모든 사람(10분)'으로 두면 PC에서 휴대폰으로도 보낼 수 있으며 실측 속도는 약 800KiB/s입니다. 이 호스트 앱은 MyGo의 네이티브 UI로 그렸고, ESP32-C5 펌웨어는 ESP-IDF로 만들어 별도 웹 페이지에서 기록합니다."
+	},
+	"icon": {
+		"file": "esp32-airdrop.webp"
+	},
+	"screenshot": "esp32-airdrop.webp",
+	"added": "2026-12-08T02:31:54Z"
+}
