@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "stillboard",
+	"name": "stillboard",
+	"author": "cr2007",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://github.com/cr2007/stillboard",
+	"repo": "cr2007/stillboard",
+	"summary": {
+		"en": "Shows your tuios AI agents, GitHub activity and stock prices on an e-paper display via Bluetooth.",
+		"zh-CN": "通过蓝牙在电子墨水屏上显示 tuios AI 代理状态、GitHub 动态与股价。",
+		"zh-TW": "透過藍牙在電子紙螢幕上顯示 tuios AI 代理狀態、GitHub 動態與股價。",
+		"ja": "tuios の AI エージェントの状態や GitHub、株価を電子ペーパーに Bluetooth で表示。",
+		"ko": "tuios AI 에이전트 상태, GitHub 활동, 주가를 전자종이에 Bluetooth로 표시."
+	},
+	"description": {
+		"en": "A tray app that shows your tuios AI agents on an OpenDisplay 1-bit e-paper panel over Bluetooth: how many are working, which one needs you and which is done. Other views show your GitHub contributions, your repositories with their CI state, and daily stock prices. The window, with a preview and the settings, is a MyGo web frontend; only an 800 x 480 panel has been tried on real hardware.",
+		"zh-CN": "常驻托盘的应用，通过蓝牙把 tuios 中 AI 代理的情况显示在 OpenDisplay 1 位电子墨水屏上：几个在工作、哪个需要你处理、哪个已完成，一目了然。其他视图还能显示 GitHub 贡献、仓库及其 CI 状态和每日股价。带预览与设置的窗口由 MyGo 的 Web 前端构建；目前只在一块 800 x 480 的屏上实测过。",
+		"zh-TW": "常駐系統匣的應用程式，透過藍牙把 tuios 中 AI 代理的狀況顯示在 OpenDisplay 1 位元電子紙螢幕上：幾個在工作、哪個需要你處理、哪個已完成，一目了然。其他檢視還能顯示 GitHub 貢獻、儲存庫及其 CI 狀態與每日股價。附預覽與設定的視窗以 MyGo 的 Web 前端打造；目前只在一塊 800 x 480 的螢幕上實測過。",
+		"ja": "tuios で動く AI エージェントの様子を、Bluetooth 経由で OpenDisplay の 1 ビット電子ペーパーに映すトレイ常駐アプリ。作業中の数、対応が必要なエージェント、完了したエージェントがひと目でわかります。ほかのビューでは GitHub のコントリビューション、リポジトリと CI の状態、毎日の株価も表示できます。プレビューと設定のウィンドウは MyGo の Web フロントエンドで作られており、実機で試したのは 800 x 480 のパネル 1 枚だけです。",
+		"ko": "tuios에서 돌아가는 AI 에이전트 상황을 Bluetooth로 OpenDisplay 1비트 전자종이 패널에 띄우는 트레이 앱입니다. 작업 중인 에이전트 수, 응답이 필요한 에이전트, 끝난 에이전트를 한눈에 보여 줍니다. 다른 뷰에서는 GitHub 기여, 저장소와 CI 상태, 일별 주가도 볼 수 있습니다. 미리보기와 설정 창은 MyGo의 웹 프런트엔드로 만들었으며, 실제 하드웨어로는 800 x 480 패널 하나만 시험했습니다."
+	},
+	"icon": {
+		"file": "stillboard.webp"
+	},
+	"screenshot": "stillboard.webp",
+	"added": "2026-12-09T02:32:01Z"
+}
