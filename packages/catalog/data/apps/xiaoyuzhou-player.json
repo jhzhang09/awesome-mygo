@@ -1,0 +1,33 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "xiaoyuzhou-player",
+	"name": "小宇宙播放器",
+	"author": "sgaxun",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://github.com/sgaxun/xiaoyuzhou-player",
+	"repo": "sgaxun/xiaoyuzhou-player",
+	"summary": {
+		"en": "An unofficial Xiaoyuzhou podcast player for the macOS menu bar and the Windows system tray.",
+		"zh-CN": "非官方小宇宙播客播放器，常驻 macOS 菜单栏与 Windows 系统托盘。",
+		"zh-TW": "非官方小宇宙 Podcast 播放器，常駐 macOS 選單列與 Windows 系統匣。",
+		"ja": "macOS のメニューバーと Windows のトレイで小宇宙を聴く非公式プレーヤー。",
+		"ko": "macOS 메뉴 막대와 Windows 트레이에서 듣는 비공식 샤오위저우 팟캐스트 플레이어."
+	},
+	"description": {
+		"en": "An unofficial Xiaoyuzhou podcast player for the macOS menu bar on Apple Silicon and the Windows 10/11 system tray, with a React frontend run through MyGo. Sign in with the Xiaoyuzhou app's QR code to pull your subscriptions and playlist; it follows the official transcripts as you listen, can show them as a scrolling subtitle at the top of the screen, and keeps progress and playlist locally.",
+		"zh-CN": "非官方的小宇宙播放器，在 Apple Silicon Mac 的菜单栏和 Windows 10/11 的系统托盘中运行，用 Go、React 与 MyGo 的 Web 前端构建。用小宇宙 App 扫码登录后可拉取订阅和播放列表，播放时同步高亮官方字幕，也能在屏幕顶部显示滚动字幕；播放列表与进度保存在本机，云端进度上传默认关闭。",
+		"zh-TW": "非官方的小宇宙播放器，在 Apple Silicon Mac 的選單列和 Windows 10/11 的系統匣中執行，以 Go、React 與 MyGo 的 Web 前端打造。用小宇宙 App 掃碼登入後可拉取訂閱和播放清單，播放時同步標示官方字幕，也能在螢幕頂端顯示捲動字幕；播放清單與進度存在本機，雲端進度上傳預設關閉。",
+		"ja": "Apple Silicon Mac のメニューバーと Windows 10/11 のシステムトレイで動く、非公式の小宇宙プレーヤー。Go と React で書かれ、MyGo の Web フロントエンドで動きます。小宇宙アプリの QR コードでログインすると購読と再生リストを取り込め、再生に合わせて公式の文字起こしをハイライトし、画面上部に流れる字幕としても表示できます。再生リストと進捗はローカルに保存され、クラウドへの進捗アップロードは初期設定でオフです。",
+		"ko": "Apple Silicon Mac의 메뉴 막대와 Windows 10/11의 시스템 트레이에서 실행되는 비공식 샤오위저우 플레이어로, Go와 React로 작성해 MyGo의 웹 프론트엔드로 만들었습니다. 샤오위저우 앱의 QR 코드로 로그인하면 구독과 재생 목록을 가져오고, 재생에 맞춰 공식 자막을 강조하며 화면 위쪽에 흐르는 자막으로도 띄울 수 있습니다. 재생 목록과 진행 상황은 로컬에 저장되고 클라우드 진행 업로드는 기본으로 꺼져 있습니다."
+	},
+	"icon": {
+		"file": "xiaoyuzhou-player.webp"
+	},
+	"screenshot": "xiaoyuzhou-player.webp",
+	"added": "2026-12-08T02:31:54Z"
+}
