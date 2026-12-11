@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "bili-daily",
+	"name": "Bili Daily",
+	"author": "VOfficial404",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://vofficial404.github.io/bili-daily/",
+	"repo": "VOfficial404/bili-daily",
+	"summary": {
+		"en": "Runs Bilibili daily tasks such as check-ins and coins for every account on your own server.",
+		"zh-CN": "自托管的 B 站日常任务工具，每天为每个账号自动签到、投币。",
+		"zh-TW": "自架的 B 站每日任務工具，每天替每個帳號自動簽到、投幣。",
+		"ja": "チェックインやコイン投げなど Bilibili の日課を毎日こなす、セルフホスト型ツール。",
+		"ko": "출석 체크, 코인 투입 등 Bilibili 일일 작업을 계정마다 매일 처리하는 셀프 호스팅 도구."
+	},
+	"description": {
+		"en": "Bili Daily runs Bilibili daily tasks such as check-ins, coins and manga for each account every day, and each run's report says why a step failed and what to do. Anything that spends money stays off by default. The server and its web panel are built separately; MyGo's native UI draws the desktop client for Windows, macOS and Linux, which can also run tasks without a server.",
+		"zh-CN": "Bili Daily 每天为每个账号跑一轮 B 站日常任务，包括签到、投币、漫画等，每轮留一份报告，写明失败那一步的原因和办法；花钱的功能默认关闭。服务端和网页面板另行构建，用 MyGo 原生 UI 绘制的是 Windows、macOS 与 Linux 桌面客户端，没有服务器时也能在本机直接跑任务。",
+		"zh-TW": "Bili Daily 每天替每個帳號跑一輪 B 站日常任務，包括簽到、投幣、漫畫等，每輪留下一份報告，寫明失敗那一步的原因和處理方式；會花錢的功能預設關閉。伺服器端和網頁面板另外建置，以 MyGo 原生 UI 繪製的是 Windows、macOS 與 Linux 桌面用戶端，沒有伺服器時也能在本機直接執行任務。",
+		"ja": "Bili Daily は、チェックイン、コイン投げ、漫画など Bilibili の日課をアカウントごとに毎日こなし、実行ごとのレポートに失敗した手順の理由と対処法を残します。お金のかかる機能は初期状態でオフです。サーバーと Web パネルは別に作られており、MyGo のネイティブ UI で描かれているのは Windows・macOS・Linux 向けのデスクトップクライアントで、サーバーがなくてもローカルでタスクを実行できます。",
+		"ko": "Bili Daily는 출석 체크, 코인 투입, 만화 등 Bilibili 일일 작업을 계정마다 매일 처리하고, 실행마다 남기는 보고서에 실패한 단계의 원인과 해결 방법을 적어 둡니다. 돈이 드는 기능은 기본으로 꺼져 있습니다. 서버와 웹 패널은 따로 만들어졌고, MyGo의 네이티브 UI로 그린 것은 Windows, macOS, Linux용 데스크톱 클라이언트로, 서버가 없어도 로컬에서 작업을 실행할 수 있습니다."
+	},
+	"icon": {
+		"file": "bili-daily.webp"
+	},
+	"screenshot": "bili-daily.webp",
+	"added": "2026-12-08T02:31:54Z"
+}
