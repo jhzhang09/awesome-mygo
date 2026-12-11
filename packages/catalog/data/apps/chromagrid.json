@@ -1,0 +1,33 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "chromagrid",
+	"name": "ChromaGrid",
+	"author": "FallingMY",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://github.com/FallingMY/chroma-grid",
+	"repo": "FallingMY/chroma-grid",
+	"summary": {
+		"en": "Matches the colors of several photos for a poster or collage and exports a .cube LUT.",
+		"zh-CN": "为海报和拼贴统一多张照片的色调，并可导出 .cube LUT。",
+		"zh-TW": "為海報和拼貼統一多張照片的色調，並可匯出 .cube LUT。",
+		"ja": "ポスターやコラージュ用に複数の写真の色をそろえ、.cube LUT として書き出せるアプリ。",
+		"ko": "포스터와 콜라주에 쓸 여러 사진의 색을 맞추고 .cube LUT로 내보냅니다."
+	},
+	"description": {
+		"en": "Matches the tones and hues of several photos for a poster or collage with deterministic OKLab math and no AI redrawing, so text and transparent PNG cutouts stay sharp. It shows the images side by side on a chosen background and exports them at full resolution or as a 33³ .cube LUT. The Windows and macOS desktop app is built with MyGo and a web frontend; the same app also runs in the browser.",
+		"zh-CN": "为海报和拼贴统一多张照片的明暗与色调，采用确定性的 OKLab 色彩计算，不用 AI 重绘，文字和透明 PNG 抠图都保持清晰。可在自选的背景上并排比较效果，并以原始分辨率导出图片，或导出 33³ 的 .cube LUT。Windows 与 macOS 桌面版由 MyGo 以 Web 前端构建，同一应用也能直接在浏览器中运行。",
+		"zh-TW": "為海報和拼貼統一多張照片的明暗與色調，採用確定性的 OKLab 色彩運算，不用 AI 重繪，文字和透明 PNG 去背圖都維持清晰。可在自選的背景上並排比較效果，並以原始解析度匯出圖片，或匯出 33³ 的 .cube LUT。Windows 與 macOS 桌面版由 MyGo 以 Web 前端建置，同一個應用程式也能直接在瀏覽器中執行。",
+		"ja": "ポスターやコラージュに並べる複数の写真の明暗と色合いを、AI による描き直しではなく決定論的な OKLab の色計算でそろえるため、文字や透過 PNG の切り抜きはくっきりしたままです。選んだ背景の上で画像を並べて比べ、元の解像度で書き出すか、33³ の .cube LUT として書き出せます。Windows・macOS 向けのデスクトップ版は MyGo と Web フロントエンドで作られ、同じアプリはブラウザーでも動きます。",
+		"ko": "포스터나 콜라주에 들어갈 여러 사진의 밝기와 색조를 AI로 다시 그리지 않고 결정론적인 OKLab 색 계산으로 맞추므로, 글자와 투명 PNG 누끼가 선명하게 유지됩니다. 고른 배경 위에 이미지를 나란히 놓고 비교하며, 원본 해상도로 내보내거나 33³ .cube LUT로 내보낼 수 있습니다. Windows·macOS 데스크톱 앱은 MyGo와 웹 프런트엔드로 만들었고, 같은 앱을 브라우저에서도 쓸 수 있습니다."
+	},
+	"icon": {
+		"file": "chromagrid.webp"
+	},
+	"screenshot": "chromagrid.webp",
+	"added": "2026-12-08T02:31:54Z"
+}
