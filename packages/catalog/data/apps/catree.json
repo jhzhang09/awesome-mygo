@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "catree",
+	"name": "Catree",
+	"author": "vulcanshen",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://github.com/vulcanshen/catree",
+	"repo": "vulcanshen/catree",
+	"summary": {
+		"en": "A git GUI that lays history out sideways and compares any commits side by side.",
+		"zh-CN": "把提交历史横向铺开、可并排比较任意提交的 Git 图形客户端。",
+		"zh-TW": "把提交歷史橫向攤開、可並排比較任意提交的 Git 圖形用戶端。",
+		"ja": "コミット履歴を横向きに広げ、選んだコミットを並べて比較できる Git GUI。",
+		"ko": "커밋 기록을 옆으로 펼치고 원하는 커밋을 나란히 비교하는 Git GUI."
+	},
+	"description": {
+		"en": "An open-source git GUI for macOS, Windows and Linux, drawn with MyGo's native UI and bringing its own git. It lays history out sideways, one commit per column with its changed files, compares any commits side by side, resolves conflicts in three columns, undoes what it does to branches, and reviews pull requests on GitHub and GitLab. AI help is optional, with your own API key.",
+		"zh-CN": "开源的 Git 图形客户端，支持 macOS、Windows 与 Linux，由 MyGo 原生 UI 绘制，自带 git。它把历史横向铺开，每个提交占一列，下面列出改动的文件；可并排比较任意提交，以三栏解决冲突，对分支的操作可撤销与重做，还能审查 GitHub 和 GitLab 上的拉取请求。AI 辅助为可选功能，使用你自己的 API 密钥。",
+		"zh-TW": "開源的 Git 圖形用戶端，支援 macOS、Windows 與 Linux，由 MyGo 原生 UI 繪製，內建自己的 git。它把歷史橫向攤開，每個提交佔一欄，下方列出變更的檔案；可並排比較任意提交，以三欄解決衝突，對分支的操作可復原與重做，還能審查 GitHub 和 GitLab 上的拉取請求。AI 輔助為選用功能，使用你自己的 API 金鑰。",
+		"ja": "macOS・Windows・Linux 向けのオープンソースの Git GUI で、MyGo のネイティブ UI で描かれ、git を同梱しています。履歴を横向きに広げて 1 コミットを 1 列に、変更したファイルをその下に表示し、任意のコミットを並べて比較できます。コンフリクトは 3 列で解決し、ブランチへの操作は取り消し・やり直しができ、GitHub と GitLab のプルリクエストもレビューできます。AI 支援は任意で、自分の API キーを使います。",
+		"ko": "macOS, Windows, Linux용 오픈 소스 Git GUI로, MyGo의 네이티브 UI로 그렸고 git을 자체 포함합니다. 기록을 옆으로 펼쳐 커밋마다 한 열에 변경한 파일을 함께 보여 주고, 원하는 커밋을 나란히 비교합니다. 충돌은 세 열로 해결하고, 브랜치에 한 작업은 실행 취소와 다시 실행이 가능하며, GitHub와 GitLab의 풀 리퀘스트도 검토할 수 있습니다. AI 도움은 선택 사항이며 자신의 API 키를 씁니다."
+	},
+	"icon": {
+		"file": "catree.webp"
+	},
+	"screenshot": "catree.webp",
+	"added": "2026-12-09T02:32:01Z"
+}
