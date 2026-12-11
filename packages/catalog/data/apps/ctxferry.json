@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "ctxferry",
+	"name": "CtxFerry",
+	"author": "whynpc9",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://github.com/whynpc9/CtxFerry",
+	"repo": "whynpc9/CtxFerry",
+	"summary": {
+		"en": "Desktop client for CtxFerry, which syncs agent context, env and secret references between devices",
+		"zh-CN": "CtxFerry 的桌面客户端，在设备间同步 AI 代理的上下文、环境变量与密钥引用。",
+		"zh-TW": "CtxFerry 的桌面用戶端，在裝置間同步 AI 代理的上下文、環境變數與金鑰參照。",
+		"ja": "CtxFerry のデスクトップ版。エージェントのコンテキストや環境変数、シークレット参照を端末間で同期。",
+		"ko": "CtxFerry 데스크톱 클라이언트. 에이전트 컨텍스트와 env, 시크릿 참조를 기기 간 동기화."
+	},
+	"description": {
+		"en": "CtxFerry carries development context that does not live in Git between devices: a private AGENTS.md overlay, project topology, notes, service URIs and references to vault secrets, delivered to coding agents and programs. MyGo's native UI draws only its desktop client, which opens the same local workspace as the CLI, built separately, to browse projects, resources and sync.",
+		"zh-CN": "CtxFerry 在设备之间传递不在 Git 里的开发上下文：私有的 AGENTS.md 覆盖层、项目拓扑、笔记、服务 URI 和保管库中密钥的引用，并交给编码代理和程序使用。MyGo 原生 UI 只用于它的桌面客户端，它与另行构建的命令行工具打开同一个本地工作区，用来查看项目、资源与同步状态。",
+		"zh-TW": "CtxFerry 在裝置之間傳遞不在 Git 裡的開發脈絡：私有的 AGENTS.md 覆寫層、專案拓撲、筆記、服務 URI 與保險庫中金鑰的參照，並交給程式設計代理和程式使用。MyGo 原生 UI 只用於它的桌面用戶端，與另行建置的命令列工具開啟同一個本機工作區，用來檢視專案、資源與同步狀態。",
+		"ja": "CtxFerry は Git に入らない開発コンテキストをデバイス間で運ぶツールで、非公開の AGENTS.md オーバーレイ、プロジェクト構成、メモ、サービス URI、保管庫のシークレットへの参照をコーディングエージェントやプログラムに渡します。MyGo のネイティブ UI で作られているのはデスクトップ版だけで、別に作られた CLI と同じローカルのワークスペースを開き、プロジェクト、リソース、同期を扱えます。",
+		"ko": "CtxFerry는 Git에 들어가지 않는 개발 컨텍스트를 기기 간에 옮기는 도구로, 비공개 AGENTS.md 오버레이, 프로젝트 구성, 메모, 서비스 URI, 볼트 시크릿 참조를 코딩 에이전트와 프로그램에 전달합니다. MyGo의 네이티브 UI로 만든 것은 데스크톱 클라이언트뿐이며, 따로 만든 CLI와 같은 로컬 작업 공간을 열어 프로젝트, 리소스, 동기화를 다룹니다."
+	},
+	"icon": {
+		"file": "ctxferry.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "ctxferry.webp",
+	"added": "2026-12-09T02:32:01Z"
+}
