@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "idevloupe",
+	"name": "iDevLoupe",
+	"author": "ac0d3r",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "devices",
+	"url": "https://idevloupe.imipy.com/",
+	"repo": "ac0d3r/idevloupe",
+	"summary": {
+		"en": "Checks an iPhone before you buy it, over a cable: locks, MDM, parts, battery and system.",
+		"zh-CN": "买 iPhone 前用数据线连上，逐项检查锁、MDM、零件、电池与系统。",
+		"zh-TW": "買 iPhone 前用傳輸線連上，逐項檢查鎖定、MDM、零件、電池與系統。",
+		"ja": "購入前の iPhone をケーブルでつなぎ、ロック、MDM、部品、バッテリー、システムを点検。",
+		"ko": "구매 전 iPhone을 케이블로 연결해 잠금, MDM, 부품, 배터리, 시스템을 점검합니다."
+	},
+	"description": {
+		"en": "A desktop iPhone manager written in Go with MyGo's native UI; for now it checks an iPhone before you buy it. Connect the phone by cable and it judges what the phone reports, item by item: Activation Lock and MDM, serials against the factory record, battery health and jailbreak traces. It works offline, keeps phone and SIM numbers out of reports, and exports text or JSON.",
+		"zh-CN": "用 Go 编写、由 MyGo 原生 UI 绘制的桌面 iPhone 管理工具，目前用于在买下 iPhone 前做检查。用数据线连接手机后，它根据手机自身报告的信息逐项判断：激活锁与 MDM、序列号是否与出厂记录一致、电池健康度以及越狱痕迹。全程离线，报告中不含电话号码与 SIM 卡号，可导出为文本或 JSON。",
+		"zh-TW": "用 Go 撰寫、由 MyGo 原生 UI 繪製的桌面 iPhone 管理工具，目前用於在買下 iPhone 前進行檢查。以傳輸線連接手機後，它依據手機自身回報的資訊逐項判斷：啟用鎖定與 MDM、序號是否與出廠紀錄相符、電池健康度以及越獄痕跡。全程離線，報告中不含電話號碼與 SIM 卡號，可匯出為文字或 JSON。",
+		"ja": "Go で書かれ、MyGo のネイティブ UI で描かれたデスクトップ向けの iPhone 管理ツール。現時点では、購入前の iPhone をチェックするためのものです。ケーブルでつなぐと、端末が自ら報告する情報を項目ごとに判定します。対象はアクティベーションロックと MDM、シリアル番号と出荷記録の照合、バッテリーの状態、脱獄の痕跡など。オフラインで動き、電話番号や SIM の番号はレポートに含めず、テキストか JSON で書き出せます。",
+		"ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 데스크톱 iPhone 관리 도구로, 지금은 구매 전 iPhone을 점검하는 데 쓰입니다. 케이블로 연결하면 기기가 스스로 보고하는 정보를 항목별로 판정합니다. 활성화 잠금과 MDM, 일련번호와 출고 기록 대조, 배터리 성능, 탈옥 흔적 등을 확인합니다. 오프라인으로 동작하며 전화번호와 SIM 번호는 보고서에 넣지 않고, 텍스트나 JSON으로 내보낼 수 있습니다."
+	},
+	"icon": {
+		"file": "idevloupe.webp"
+	},
+	"screenshot": "idevloupe.webp",
+	"added": "2026-12-09T10:27:01Z"
+}
