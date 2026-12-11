@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "jean",
+	"name": "Jean",
+	"author": "coollabsio",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://jean.build",
+	"repo": "coollabsio/jean",
+	"summary": {
+		"en": "A desktop workspace that runs AI coding agents in parallel, each in its own git worktree.",
+		"zh-CN": "并行运行 AI 编程代理的桌面工作区，每个任务各用一个 git worktree。",
+		"zh-TW": "並行執行 AI 程式代理的桌面工作區，每項任務各用一個 git worktree。",
+		"ja": "AI コーディングエージェントを、git worktree ごとに並行して動かすデスクトップアプリ。",
+		"ko": "AI 코딩 에이전트를 각자의 git worktree에서 병렬로 돌리는 데스크톱 작업 공간."
+	},
+	"description": {
+		"en": "Runs Claude, Codex, Cursor, OpenCode and other agent CLIs you already have in parallel, each task in its own git worktree, with a built-in terminal, diff review with line comments and GitHub, Linear and Sentry integrations. MyGo builds the desktop app, a React frontend in the system webview; the headless jean-server for Linux, which the app can also connect to, is a separate Go program.",
+		"zh-CN": "并行运行 Claude、Codex、Cursor、OpenCode 等 AI 编程代理，每个任务各占一个 git worktree，内置终端、可逐行评论的差异审阅及 GitHub、Linear、Sentry 集成。MyGo 构建的是桌面应用，React 前端运行在系统 WebView 中；面向 Linux 的无界面 jean-server 另行构建，桌面应用可连接它。",
+		"zh-TW": "並行執行 Claude、Codex、Cursor、OpenCode 等 AI 程式代理，每項任務各用一個 git worktree，內建終端機、可逐行留言的差異檢視及 GitHub、Linear、Sentry 整合。MyGo 建置的是桌面應用程式，React 前端在系統 WebView 中執行；面向 Linux 的無介面 jean-server 另行建置，桌面版也能連線到它。",
+		"ja": "Claude、Codex、Cursor、OpenCode など AI コーディングエージェントを、タスクごとに git worktree を分けて並行して動かします。ターミナル、行コメントできる差分レビュー、GitHub・Linear・Sentry との連携も備えます。MyGo が作るのはデスクトップアプリで、React 製の画面をシステムの WebView で表示します。Linux 向けのヘッドレスな jean-server は別のビルドで、デスクトップアプリから接続できます。",
+		"ko": "Claude, Codex, Cursor, OpenCode 등 AI 코딩 에이전트를 작업마다 별도의 git worktree에서 병렬로 실행하며, 터미널, 줄 단위 코멘트를 다는 diff 리뷰, GitHub·Linear·Sentry 연동을 갖췄습니다. MyGo로 만든 것은 데스크톱 앱으로, React 프런트엔드를 시스템 WebView에 띄웁니다. Linux용 헤드리스 jean-server는 따로 빌드되며 데스크톱 앱에서 연결할 수 있습니다."
+	},
+	"icon": {
+		"file": "jean.webp"
+	},
+	"screenshot": "jean.webp",
+	"added": "2026-12-09T02:32:01Z"
+}
