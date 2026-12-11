@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "mygo-jsonfmt",
+	"name": "JSON 格式化工具",
+	"author": "keqing1314",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://github.com/keqing1314/mygo-jsonfmt",
+	"repo": "keqing1314/mygo-jsonfmt",
+	"summary": {
+		"en": "Formats, minifies and converts JSON to XML, with search and highlighting in the output.",
+		"zh-CN": "JSON 格式化、压缩与转 XML 的桌面工具，可在结果中搜索并高亮。",
+		"zh-TW": "JSON 格式化、壓縮與轉 XML 的桌面工具，可在結果中搜尋並標示。",
+		"ja": "JSON の整形・圧縮・XML 変換ができるデスクトップツール。結果を検索してハイライト。",
+		"ko": "JSON 정렬, 압축, XML 변환을 하는 데스크톱 도구. 결과에서 검색하고 강조 표시합니다."
+	},
+	"description": {
+		"en": "A desktop JSON tool drawn with MyGo's native UI, with no web frontend: paste JSON on the left and get it formatted, minified to one line or converted to XML on the right. Formatting keeps key order and number literals and points to the line and column of a syntax error. The output can be searched with every match highlighted, shown with line numbers and copied; input is capped at 2 MB.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的桌面 JSON 工具，不依赖 Web 前端：左侧粘贴 JSON，右侧得到格式化、压缩成单行或转换为 XML 的结果。格式化会保留键的顺序和数字字面量，出错时指出所在行列。输出可以搜索并高亮所有匹配，可显示行号、一键复制；输入上限为 2 MB。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的桌面 JSON 工具，不依賴 Web 前端：左側貼上 JSON，右側得到格式化、壓縮成單行或轉換為 XML 的結果。格式化會保留鍵的順序和數字字面值，出錯時指出所在行列。輸出可以搜尋並標示所有符合項目，可顯示行號、一鍵複製；輸入上限為 2 MB。",
+		"ja": "MyGo のネイティブ UI で描かれたデスクトップ用 JSON ツールで、Web フロントエンドは使いません。左に JSON を貼り付けると、右に整形、1 行への圧縮、XML への変換の結果が出ます。整形ではキーの順序と数値の表記を保ち、構文エラーは行と列で示します。出力は検索してすべての一致をハイライトでき、行番号の表示とコピーにも対応します。入力の上限は 2 MB です。",
+		"ko": "MyGo의 네이티브 UI로 그린 데스크톱 JSON 도구로, 웹 프런트엔드를 쓰지 않습니다. 왼쪽에 JSON을 붙여 넣으면 오른쪽에 정렬, 한 줄 압축, XML 변환 결과가 나옵니다. 정렬할 때 키 순서와 숫자 표기를 그대로 두고, 문법 오류는 줄과 열로 알려 줍니다. 출력에서 검색하면 모든 일치 항목이 강조되며, 줄 번호 표시와 복사도 됩니다. 입력은 최대 2MB입니다."
+	},
+	"icon": {
+		"file": "mygo-jsonfmt.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "mygo-jsonfmt.webp",
+	"added": "2026-12-08T02:31:54Z"
+}
