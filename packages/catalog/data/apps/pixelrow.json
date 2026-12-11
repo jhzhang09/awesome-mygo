@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "pixelrow",
+	"name": "PixelRow",
+	"author": "v420v",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://github.com/v420v/pixelrow",
+	"repo": "v420v/pixelrow",
+	"summary": {
+		"en": "A database client that groups connections and tabs by project and switches them together.",
+		"zh-CN": "按项目归组连接与标签页、一并切换的数据库客户端。",
+		"zh-TW": "按專案歸組連線與分頁、一併切換的資料庫用戶端。",
+		"ja": "接続とタブをプロジェクトごとにまとめ、一緒に切り替えられるデータベースクライアント。",
+		"ko": "연결과 탭을 프로젝트별로 묶어 함께 전환하는 데이터베이스 클라이언트."
+	},
+	"description": {
+		"en": "A database client for PostgreSQL, MySQL, MariaDB, CockroachDB, SQLite and Redis, drawn with MyGo's native UI. Each project gets its own space holding its connections and tabs, and swiping the sidebar switches between them. Connections are set up in a TOML file under ~/.config/pixelrow, where one can be marked read-only to reject writes; passwords are kept there in plain text.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的数据库客户端，支持 PostgreSQL、MySQL、MariaDB、CockroachDB、SQLite 与 Redis。每个项目有自己的空间，收纳各自的连接与标签页，在侧边栏上滑动即可切换。连接写在 ~/.config/pixelrow 下的 TOML 文件里，可设为只读以拒绝写入操作；密码以明文保存在该文件中。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的資料庫用戶端，支援 PostgreSQL、MySQL、MariaDB、CockroachDB、SQLite 與 Redis。每個專案有自己的空間，收納各自的連線與分頁，在側邊欄上滑動即可切換。連線寫在 ~/.config/pixelrow 下的 TOML 檔案裡，可設為唯讀以拒絕寫入操作；密碼以明文儲存在該檔案中。",
+		"ja": "MyGo のネイティブ UI で描かれたデータベースクライアントで、PostgreSQL、MySQL、MariaDB、CockroachDB、SQLite、Redis に対応します。プロジェクトごとに接続とタブをまとめたスペースを持ち、サイドバーをスワイプして切り替えます。接続は ~/.config/pixelrow にある TOML ファイルに書き、読み取り専用にして書き込みを拒否することもできます。パスワードはこのファイルに平文で保存されます。",
+		"ko": "MyGo의 네이티브 UI로 그린 데이터베이스 클라이언트로, PostgreSQL, MySQL, MariaDB, CockroachDB, SQLite, Redis를 지원합니다. 프로젝트마다 연결과 탭을 담은 스페이스가 있고, 사이드바를 스와이프해 스페이스를 전환합니다. 연결은 ~/.config/pixelrow 아래의 TOML 파일에 적으며, 읽기 전용으로 지정해 쓰기 작업을 막을 수 있습니다. 비밀번호는 이 파일에 평문으로 저장됩니다."
+	},
+	"icon": {
+		"file": "pixelrow.webp"
+	},
+	"screenshot": "pixelrow.webp",
+	"added": "2026-12-08T02:31:54Z"
+}
