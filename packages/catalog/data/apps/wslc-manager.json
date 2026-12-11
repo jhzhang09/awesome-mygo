@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "wslc-manager",
+	"name": "WSLC Manager",
+	"author": "ArnoChenFx",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "dev",
+	"url": "https://github.com/ArnoChenFx/wslc-manager",
+	"repo": "ArnoChenFx/wslc-manager",
+	"summary": {
+		"en": "A native Windows app for WSL containers (wslc): containers, images, volumes and Compose projects.",
+		"zh-CN": "原生 Windows 应用，管理 WSL 容器（wslc）、镜像、卷与 Compose。",
+		"zh-TW": "原生 Windows 應用，管理 WSL 容器（wslc）、映像檔與 Compose。",
+		"ja": "Windows で WSL コンテナ（wslc）とイメージ、Compose を管理するネイティブアプリ。",
+		"ko": "Windows에서 WSL 컨테이너(wslc), 이미지, Compose를 관리하는 네이티브 앱."
+	},
+	"description": {
+		"en": "A Windows app for WSL containers (wslc), drawn with MyGo's native UI with no webview or Electron. It starts, stops and inspects containers with live stats and logs, pulls and updates images, manages volumes and networks, and runs Compose projects from compose.yaml with a built-in engine, also shipped as the separate wslc-compose command-line tool. It needs Windows 10 or 11 with WSL.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的 Windows 版 WSL 容器（wslc）管理工具，没有 Web 视图，也没有 Electron。可以启动、停止和检查容器，实时查看资源占用与日志；拉取和更新镜像，管理卷与网络，并用内置引擎运行包含 compose.yaml 的 Compose 项目，这套引擎也单独提供为 wslc-compose 命令行工具。需要 Windows 10/11 与 WSL。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的 Windows 版 WSL 容器（wslc）管理工具，沒有 Web 視圖，也沒有 Electron。可以啟動、停止和檢視容器，即時查看資源用量與日誌；拉取和更新映像檔，管理磁碟區與網路，並以內建引擎執行含 compose.yaml 的 Compose 專案，這套引擎也另以 wslc-compose 命令列工具提供。需要 Windows 10/11 與 WSL。",
+		"ja": "MyGo のネイティブ UI で描かれた、WSL コンテナー（wslc）を管理する Windows アプリ。Web ビューも Electron もありません。リソース統計とログをライブで見ながらコンテナーを起動・停止・調査でき、イメージの取得と更新、ボリュームとネットワークの管理、compose.yaml のある Compose プロジェクトの実行を内蔵エンジンで行います。このエンジンは単体のコマンドラインツール wslc-compose としても配布されています。Windows 10/11 と WSL が必要です。",
+		"ko": "MyGo의 네이티브 UI로 그린 WSL 컨테이너(wslc) 관리용 Windows 앱으로, 웹 뷰도 Electron도 없습니다. 실시간 리소스 통계와 로그를 보며 컨테이너를 시작, 중지, 검사하고, 이미지를 받아 업데이트하며, 볼륨과 네트워크를 관리하고, compose.yaml이 있는 Compose 프로젝트를 내장 엔진으로 실행합니다. 이 엔진은 별도의 wslc-compose 명령줄 도구로도 제공됩니다. Windows 10/11과 WSL이 필요합니다."
+	},
+	"icon": {
+		"file": "wslc-manager.webp"
+	},
+	"screenshot": "wslc-manager.webp",
+	"added": "2026-12-08T02:31:54Z"
+}
