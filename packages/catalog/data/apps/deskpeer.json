@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "deskpeer",
+	"name": "DeskPeer",
+	"author": "Syngnat",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "system",
+	"url": "https://github.com/Syngnat/deskpeer",
+	"repo": "Syngnat/deskpeer",
+	"summary": {
+		"en": "A P2P-first, self-hostable remote desktop with video streaming, file transfer and a terminal.",
+		"zh-CN": "P2P 优先、可自托管的远程桌面，支持画面串流、文件传输与终端访问。",
+		"zh-TW": "P2P 優先、可自架的遠端桌面，支援畫面串流、檔案傳輸與終端機存取。",
+		"ja": "P2P 優先でセルフホストもできるリモートデスクトップ。画面配信、ファイル転送、ターミナルに対応。",
+		"ko": "P2P 우선, 직접 호스팅도 되는 원격 데스크톱. 화면 스트리밍, 파일 전송, 터미널 접속 지원."
+	},
+	"description": {
+		"en": "The Windows, macOS and Linux client of DeskPeer, a P2P-first, self-hostable remote desktop, drawn with MyGo's native UI and no web view; its Android and iOS apps, server and headless agent are built separately. It connects over WebRTC directly or via your own STUN/TURN relay, streams up to 2560×1440 at 120 FPS, and syncs the clipboard and transfers files.",
+		"zh-CN": "DeskPeer 是 P2P 优先、可自托管的远程桌面，这是它的 Windows、macOS 与 Linux 桌面客户端，用 MyGo 原生 UI 绘制，没有 WebView；Android、iOS 应用、服务端和无头代理另行构建。它通过 WebRTC 直连，或经你自己的 STUN/TURN 中继连接，画面最高 2560×1440、120 FPS，并支持剪贴板同步与文件传输。",
+		"zh-TW": "DeskPeer 是 P2P 優先、可自架的遠端桌面，這是它的 Windows、macOS 與 Linux 桌面用戶端，用 MyGo 原生 UI 繪製，沒有 WebView；Android、iOS 應用程式、伺服器和無頭代理程式另行建置。它透過 WebRTC 直連，或經你自己的 STUN/TURN 中繼連線，畫面最高 2560×1440、120 FPS，並支援剪貼簿同步與檔案傳輸。",
+		"ja": "P2P 優先でセルフホストもできるリモートデスクトップ DeskPeer の、Windows・macOS・Linux 向けデスクトップクライアント。MyGo のネイティブ UI で描かれ、WebView は使いません。Android・iOS アプリ、サーバー、ヘッドレスエージェントは別に作られています。WebRTC で直接、または自前の STUN/TURN リレー経由で接続し、最大 2560×1440・120 FPS で画面を配信、クリップボード同期とファイル転送もできます。",
+		"ko": "P2P 우선이며 직접 호스팅할 수 있는 원격 데스크톱 DeskPeer의 Windows·macOS·Linux 데스크톱 클라이언트로, MyGo의 네이티브 UI로 그렸고 웹뷰가 없습니다. Android·iOS 앱, 서버, 헤드리스 에이전트는 따로 만들어집니다. WebRTC로 직접 연결하거나 자체 STUN/TURN 릴레이를 거치며, 최대 2560×1440, 120 FPS로 화면을 스트리밍하고 클립보드 동기화와 파일 전송을 지원합니다."
+	},
+	"icon": {
+		"file": "deskpeer.webp"
+	},
+	"screenshot": "deskpeer.webp",
+	"added": "2026-12-08T02:31:54Z"
+}
