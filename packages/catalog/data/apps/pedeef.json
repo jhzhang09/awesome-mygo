@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "pedeef",
+	"name": "Pedeef",
+	"author": "haloapping",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "notes",
+	"url": "https://github.com/haloapping/pedeef",
+	"repo": "haloapping/pedeef",
+	"summary": {
+		"en": "Merge, split and edit PDFs on your device; Office files and images can be merged in too.",
+		"zh-CN": "在本机合并、拆分和编辑 PDF，Office 文件和图片也能一起合并。",
+		"zh-TW": "在本機合併、分割和編輯 PDF，Office 檔案和圖片也能一起合併。",
+		"ja": "PDF の結合・分割・編集を手元で。Office ファイルや画像もまとめて結合できます。",
+		"ko": "내 기기에서 PDF를 합치고 나누고 편집합니다. Office 파일과 이미지도 합칠 수 있습니다."
+	},
+	"description": {
+		"en": "A PDF utility drawn with MyGo's native UI, with no web view and no network code. It merges PDFs, Office documents, text and images into one PDF after previewing the page order, splits a PDF by page or range into a ZIP archive, and adds text, images or signatures as overlays that leave the original pages untouched. Office files need LibreOffice installed; editing needs Poppler or LibreOffice.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的 PDF 工具，没有 Web 视图，也不含任何联网代码。它能把 PDF、Office 文档、文本和图片合并成一个 PDF，保存前可预览页序并拖动调整；也能按页或页码范围拆分 PDF 并打包成 ZIP，还能以叠加层方式添加文字、图片或签名，不改动原有页面。转换 Office 文件需要本机安装 LibreOffice，编辑需要 Poppler 或 LibreOffice。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的 PDF 工具，沒有 Web 視圖，也不含任何連網程式碼。它能把 PDF、Office 文件、文字檔和圖片合併成一個 PDF，儲存前可預覽頁序並拖曳調整；也能依頁面或頁碼範圍分割 PDF 並打包成 ZIP，還能以疊加層方式加入文字、圖片或簽名，不更動原有頁面。轉換 Office 檔案需要本機安裝 LibreOffice，編輯需要 Poppler 或 LibreOffice。",
+		"ja": "MyGo のネイティブ UI で描かれた PDF ツール。Web ビューもネットワーク処理もありません。PDF、Office 文書、テキスト、画像を一つの PDF に結合でき、保存前にページ順をプレビューして並べ替えられます。ページごとや範囲指定での分割は ZIP にまとめて保存し、編集ではテキスト、画像、署名を元のページを変えずに重ねて追加します。Office ファイルの変換には LibreOffice、編集には Poppler か LibreOffice が必要です。",
+		"ko": "MyGo의 네이티브 UI로 그린 PDF 도구로, 웹 뷰도 네트워크 코드도 없습니다. PDF, Office 문서, 텍스트, 이미지를 하나의 PDF로 합치며 저장 전에 페이지 순서를 미리 보고 바꿀 수 있습니다. 페이지별이나 범위별로 나눈 PDF는 ZIP으로 묶어 저장하고, 편집 시 텍스트, 이미지, 서명을 원본 페이지는 그대로 둔 채 겹쳐 추가합니다. Office 파일 변환에는 LibreOffice, 편집에는 Poppler나 LibreOffice가 필요합니다."
+	},
+	"icon": {
+		"file": "pedeef.webp"
+	},
+	"screenshot": "pedeef.webp",
+	"added": "2026-12-08T02:31:54Z"
+}
