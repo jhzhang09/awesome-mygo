@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "vibevalley",
+	"name": "VibeValley",
+	"author": "vibevalleyhq",
+	"kind": "native",
+	"platforms": [
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://vibevalley.dev",
+	"repo": "vibevalleyhq/vibevalley",
+	"summary": {
+		"en": "A macOS workspace that runs local coding agents side by side, with progress shown as a pixel farm.",
+		"zh-CN": "在 macOS 上并行调度本地 AI 编码代理的工作台，进度化作像素农场。",
+		"zh-TW": "在 macOS 上平行調度本機 AI 程式代理的工作台，進度化為像素農場。",
+		"ja": "ローカルのコーディングエージェントを並行で動かす macOS ワークスペース。進捗はピクセル農場に。",
+		"ko": "로컬 코딩 에이전트를 병렬로 돌리는 macOS 작업 공간. 진행 상황은 픽셀 농장으로 표시."
+	},
+	"description": {
+		"en": "A macOS workspace that runs local coding agents such as Claude Code, Codex and Antigravity in parallel, each task in its own git worktree, sharing notes with them over MCP. Finished work comes back as a receipt with metrics, before/after views and a diff, and progress shows as crops on a pixel farm. The desktop client is drawn with MyGo's native UI; its notch companion is written in Swift.",
+		"zh-CN": "在 macOS 上并行运行 Claude Code、Codex、Antigravity 等本地编码代理的工作台，每个任务独占一个 git worktree，并通过 MCP 与代理共享笔记。完成的工作以收成单交回，附带指标、前后对比与 Diff，进度则在像素农场上长成庄稼。桌面端由 MyGo 原生 UI 绘制，刘海伴生程序用 Swift 编写。",
+		"zh-TW": "在 macOS 上平行執行 Claude Code、Codex、Antigravity 等本機程式代理的工作台，每個任務獨占一個 git worktree，並透過 MCP 與代理共用筆記。完成的工作以收成單交回，附上指標、前後對比與 Diff，進度則在像素農場上長成作物。桌面端由 MyGo 原生 UI 繪製，瀏海伴生程式以 Swift 撰寫。",
+		"ja": "Claude Code、Codex、Antigravity などのローカルなコーディングエージェントを並行して動かす macOS 用ワークスペース。タスクごとに専用の git worktree を割り当て、MCP 経由でエージェントとノートを共有します。終わった作業は指標、ビフォー・アフター、差分をまとめた収穫レポートとして戻り、進捗はピクセル農場の作物として育ちます。デスクトップ版は MyGo のネイティブ UI で描かれ、ノッチのコンパニオンは Swift 製です。",
+		"ko": "Claude Code, Codex, Antigravity 같은 로컬 코딩 에이전트를 병렬로 돌리는 macOS 작업 공간입니다. 작업마다 전용 git worktree를 두고, MCP로 에이전트와 노트를 공유합니다. 끝난 작업은 지표, 전후 비교, 디프를 담은 수확 보고서로 돌아오고, 진행 상황은 픽셀 농장의 작물로 자랍니다. 데스크톱 클라이언트는 MyGo의 네이티브 UI로 그렸고, 노치 컴패니언은 Swift로 작성했습니다."
+	},
+	"icon": {
+		"file": "vibevalley.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "vibevalley.webp",
+	"added": "2026-12-09T02:32:01Z"
+}
