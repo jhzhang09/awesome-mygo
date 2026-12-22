@@ -4,7 +4,9 @@
 	"name": "AI Limit",
 	"author": "hoanglong2311",
 	"kind": "native",
-	"platforms": ["mac"],
+	"platforms": [
+		"mac"
+	],
 	"group": "agents",
 	"url": "https://github.com/hoanglong2311/AI-limit",
 	"repo": "hoanglong2311/AI-limit",
@@ -25,9 +27,6 @@
 	"icon": {
 		"file": "ai-limit.webp"
 	},
-	"provisional": [
-		"icon"
-	],
 	"screenshot": "ai-limit.webp",
 	"added": "2026-11-05T15:37:24Z"
 }
