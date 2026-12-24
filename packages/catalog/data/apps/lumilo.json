@@ -1,14 +1,16 @@
 {
 	"$schema": "../schema/app.schema.json",
 	"slug": "lumilo",
-	"name": "Lumilo",
+	"name": "Syntha",
 	"author": "kotuke",
 	"kind": "native",
-	"platforms": ["mac"],
+	"platforms": [
+		"mac"
+	],
 	"category": "DeveloperApplication",
 	"group": "ai",
-	"url": "https://github.com/kotuke/lumilo",
-	"repo": "kotuke/lumilo",
+	"url": "https://github.com/kotuke/syntha",
+	"repo": "kotuke/syntha",
 	"summary": {
 		"en": "A macOS menu-bar panel for local LLM engines.",
 		"zh-CN": "macOS 菜单栏面板，管理本地 LLM 引擎。",
@@ -25,7 +27,7 @@
 	},
 	"screenshot": "lumilo.webp",
 	"icon": {
-		"ailogo": "lumilo"
+		"file": "lumilo.webp"
 	},
 	"added": "2026-11-04T02:24:49Z"
 }
